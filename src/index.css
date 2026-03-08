@@ -1,0 +1,49 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+html{
+  font-size:62.5%;
+}
+
+body{
+  font-family: 'Verdana',sans-serif;
+  line-height: 1.5;
+  color:rgb(59, 59, 59);
+}
+.container{
+  max-width:1200px;
+  width:90%;
+  margin:0 auto;
+}
+h1{
+  font-size:4rem;
+  text-align: center;
+  margin: 2rem 0;
+  letter-spacing: -2px;
+  line-height: 1.2;
+}
+.nav-bar{
+  background-color: #444;
+  padding:1rem 2rem;
+  display:flex;
+  justify-content:space-between;
+}
+.nav-links{
+  color:white;
+  font-size: 1.6rem;
+  text-decoration: none;
+  transition: color 0.5s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+.nav-links:hover,.nav-links:active{
+  color:orangered;
+  background-color: #222;
+  
+}
+p{
+  font-size: 1.4rem;
+}

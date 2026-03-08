@@ -3,11 +3,13 @@ import {Link} from "react-router-dom"
 
 function NavBar(){
     return(
-        <nav>
-            <Link to="/">Home</Link>
-            <Link to="/about">About</Link>
-            <Link to="/contact">Contact</Link>
-        </nav>
+        <div>
+            <nav className="nav-bar">
+                <Link className="nav-links" to="/">Home</Link>
+                <Link className="nav-links" to="/about">About</Link>
+                <Link className="nav-links" to="/contact">Contact</Link>
+            </nav>
+        </div>
         
     );
 }
